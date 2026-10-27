@@ -1927,6 +1927,7 @@ class Hooks implements
 				],
 				'dependencies' => [
 					'ext.ipInfo',
+					'mediawiki.Title',
 				],
 			] );
 		}
@@ -2007,7 +2008,7 @@ class Hooks implements
 		if ( $this->shouldMoveDonateLink( $skin ) ) {
 			$sitesupport = [ 'sitesupport' => [
 				'text' => $context->msg( 'sitesupport' )->text(),
-				'href' => $context->msg( 'sitesupport-url' )->text(),
+				'href' => Skin::makeInternalOrExternalUrl( $context->msg( 'sitesupport-url' )->text() ),
 				'title' => $context->msg( 'tooltip-n-sitesupport' )->text(),
 				'icon' => 'heart',
 				'data' => [
