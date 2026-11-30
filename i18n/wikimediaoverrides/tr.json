@@ -15,7 +15,8 @@
 			"SwornToTranslate29",
 			"ToprakM",
 			"Uncitoyen",
-			"Victor Trevor"
+			"Victor Trevor",
+			"Vito Genovese"
 		]
 	},
 	"wikimedia-acct_creation_throttle_hit": "IP adresinizi kullanarak bu vikiyi ziyaret edenler, son $2 içinde {{PLURAL:$1|1 hesap|$1 hesap}} oluşturdu. Bu, bu zaman diliminde izin verilen en fazla sayıdır.\nSonuç olarak, bu IP adresini kullanan ziyaretçiler şu anda daha fazla hesap oluşturamaz.\n\nWikimedia projelerine katkıda bulunmanın odak noktası olduğu bir etkinlikteyseniz, lütfen bu sorunu çözmeye yardımcı olması için [[m:Mass account creation#Requesting_temporary_lift_of_IP_cap|IP üst sınırının geçici olarak kaldırılmasının istenmesi]] konusuna bakın.",
@@ -60,8 +61,8 @@
 	"wikimedia-apierror-urlshortener-disabled": "Kısa bağlantılar sadece meta.wikimedia.org vikiye yapılan bir çağrı ile oluşturulabilir.",
 	"wikimedia-urlshortener-badaccessgroups": "Kısa bağlantılar yalnızca meta.wikimedia.org adresindeki [[:m:Special:UrlShortener|Special:UrlShortener]] sayfasından oluşturulabilir.",
 	"wikimedia-apierror-urlshortener-permissiondenied": "Kısa bağlantılar sadece meta.wikimedia.org vikiye yapılan bir atıf ile oluşturulabilir.",
-	"wikimedia-mwoauth-consumer-allwikis": "Tüm Vikimedya projeleri",
-	"wikimedia-mwoauth-form-description-allwikis": "Merhaba $1,\n\nİsteğinizi tamamlayabilmek için '''$2''' uygulamasının, tüm Vikimedya projelerinde sizin adınıza aşağıdaki işlemleri gerçekleştirme iznine ihtiyacı var:\n\n$4",
+	"wikimedia-mwoauth-consumer-allwikis": "Tüm Wikimedia projeleri",
+	"wikimedia-mwoauth-form-description-allwikis": "Merhaba $1,\n\nİsteğinizi tamamlayabilmek için '''$2''' uygulamasının, tüm Wikimedia projelerinde sizin adınıza aşağıdaki işlemleri gerçekleştirme iznine ihtiyacı var:\n\n$4",
 	"wikimedia-mwoauth-form-description-allwikis-nogrants": "Merhaba $1,\n\nİsteğinizi tamamlayabilmek için '''$2''' uygulamasının, tüm Vikimedya projelerinde sizin adınıza bilgilere erişme iznine ihtiyacı var. Hesabınızla herhangi bir değişiklik yapılmayacak.",
 	"wikimedia-mwoauth-form-description-allwikis-privateinfo": "Merhaba $1,\n\nİsteğinizi tamamlayabilmek için '''$2''' uygulamasının, tüm Vikimedya projelerinde gerçek adınız ve e-posta adresiniz de dahil olmak üzere sizinle ilgili bilgilere erişim iznine ihtiyacı var. Hesabınızla herhangi bir değişiklik yapılmayacak.",
 	"wikimedia-mwoauth-form-description-allwikis-privateinfo-norealname": "Merhaba $1,\n\nİsteğinizi tamamlayabilmek için '''$2''' uygulamasının, tüm Vikimedya projelerinde e-posta adresiniz dâhil olmak üzere sizinle ilgili bilgilere erişim iznine ihtiyacı var. Hesabınızla herhangi bir değişiklik yapılmayacak.",
