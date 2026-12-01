@@ -110,6 +110,7 @@
 	"wikibase-otherprojects-testwikidata": "ⵡⵉⴽⵉⵙⴼⴽⴰ",
 	"wikibase-otherprojects-mediawiki": "ⵎⵉⴷⵢⴰⵡⵉⴽⵉ",
 	"wikibase-otherprojects-meta": "ⵎⵉⵜⴰ-ⵡⵉⴽⵉ",
+	"wikibase-otherprojects-outreach": "ⴰⵎⵢⴰⵡⴰⴹ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
 	"wikibase-otherprojects-sources": "ⵡⵉⴽⵉⵙⴰⴳⵎ ⴰⴳⵜⵓⵜⵍⴰⵢ",
 	"wikibase-otherprojects-species": "ⵡⵉⴽⵉⵏⴰⵡⵏ",
 	"wikibase-otherprojects-wikibooks": "ⵡⵉⴽⵉⴷⵍⵉⵙⵏ",
@@ -139,6 +140,7 @@
 	"wikimedia-taglines-commons": "ⵜⴰⴳⵔⵓⵎⵎⴰ ⵏ ⵓⵙⵏⵖⵎⵙ ⵉⵍⴻⵍⵍⵉ",
 	"wikimedia-taglines-foundationgovwiki": "ⴰⵏⵜⴰⵎ ⴰⵎⴰⴷⴷⵓⴷ ⵏ ⵜⵏⴱⴰⴹⵜ ⵏ ⵜⵎⵔⵙⵍⵜ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
 	"wikimedia-taglines-foundationsite": "ⴰⵙⵉⵜ ⴰⵎⴰⴷⴷⵓⴷ ⵏ ⵜⵎⵔⵙⵍⵜ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
+	"wikimedia-taglines-outreach": "ⴰⵎⵢⴰⵡⴰⴹ ⵏ ⵡⵉⴽⵉ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
 	"wikimedia-taglines-sources": "ⵜⴰⵙⴷⵍⵉⵙⵜ ⵏ ⵜⵓⵎⴰⵢⵜ ⵜⵉⵍⴻⵍⵍⵉⵜ",
 	"wikimedia-taglines-wikibooks": "ⵉⴷⵍⵉⵙⵏ ⵏ ⵜⵖⵔⵉ ⵉⵍⴻⵍⵍⵉⵜⵏ",
 	"wikimedia-taglines-wikidata": "ⵜⴰⵙⵉⵍⴰ ⵏ ⵜⵓⵙⵙⵏⴰ ⵜⵉⵍⴻⵍⵍⵉⵜ",
@@ -173,5 +175,11 @@
 	"research-incentive-answer-negative": "ⵓⵀⵓ",
 	"research-incentive-confirm-msg": "ⵜⴰⵏⵎⵎⵉⵔⵜ!",
 	"wikimedia-projects-label": "ⵉⵙⵏⴼⴰⵕⵏ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
-	"wikimedia-foundation-department-shortname-communications": "ⵉⵎⵢⴰⵡⴰⴹⵏ"
+	"wikimedia-news-label": "ⵉⵏⵖⵎⵉⵙⵏ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
+	"wikimedia-foundation-news-label": "ⵉⵏⵖⵎⵉⵙⵏ ⵏ ⵜⵉⵎⵔⵙⵍⵜ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
+	"wikimedia-foundation-memory-bank-label": "ⴰⴱⴰⵏⴽ ⵏ ⵜⵎⴽⵜⵉⵜ ⵏ ⵜⵎⵔⵙⵍⵜ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
+	"wikimedia-foundation-logo-label": "ⵜⴰⵎⴰⵜⴰⵔⵜ ⵏ ⵜⵎⵔⵙⵍⵜ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
+	"wikimedia-foundation-department-shortname-communications": "ⵉⵎⵢⴰⵡⴰⴹⵏ",
+	"wikimedia-foundation-about-label": "ⵅⴼ ⵜⵎⵔⵙⵍⵜ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ",
+	"wikimedia-foundation-contact-label": "ⵎⵙⴰⵡⴰⵍ ⴷ ⵜⵎⵔⵙⵍⵜ ⵏ ⵡⵉⴽⵉⵎⵉⴷⵢⴰ"
 }
