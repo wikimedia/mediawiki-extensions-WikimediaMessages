@@ -3,6 +3,7 @@
 		"authors": [
 			"AnYiLin",
 			"Cwlin0416",
+			"Kelly Hsueh",
 			"Kly",
 			"LNDDYL",
 			"LaMagiaaa",
@@ -60,7 +61,7 @@
 	"wikimedia-globalblocking-blockedtext-on-range": "您的IP位址處於[[m:Special:MyLanguage/Global blocks|所有維基媒體基金會wiki上被封鎖]]的區段範圍內。",
 	"wikimedia-globalblocking-blockedtext-on-proxy": "您的請求所使用的一個或多個代理伺服器已被[[m:Special:MyLanguage/Global blocks|全域封鎖]]。",
 	"wikimedia-globalblocking-blockedtext-on-user": "您的帳號已[[m:Special:MyLanguage/Global blocks|在所有 wiki 上受到封鎖]]。",
-	"wikimedia-globalblocking-blockedtext-mistake": "如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard\n|監管員封鎖精靈]]中檢視更多資訊和說明。",
+	"wikimedia-globalblocking-blockedtext-mistake": "如果您認為自己被封鎖是場錯誤，可以在[[m:Special:MyLanguage/Stewards/Wizard|監管員封鎖精靈]]中檢視更多資訊和說明。",
 	"wikimedia-skin-minerva-donate-banner-message": "立即捐款",
 	"wikimedia-skin-minerva-donate-banner-subtitle": "如果維基百科對您有助益，不妨現在就考慮捐款。",
 	"wikimedia-skin-minerva-donate-banner-subtitle-generic": "如果本站對您有助益，不妨考慮現在捐款。",
