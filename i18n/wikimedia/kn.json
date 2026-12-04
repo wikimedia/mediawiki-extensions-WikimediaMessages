@@ -14,7 +14,8 @@
 			"~aanzx",
 			"לערי ריינהארט",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
-			"ಶಿವಕುಮಾರ್ ನಾಯಕ್"
+			"ಶಿವಕುಮಾರ್ ನಾಯಕ್",
+			"Srf123"
 		]
 	},
 	"sitesupport": "ದೇಣಿಗೆ",
@@ -112,11 +113,14 @@
 	"wikibase-otherprojects-wikivoyage": "ವಿಕಿವಾಯೆಜ್",
 	"wikibase-otherprojects-wiktionary": "ವಿಕ್ಷನರಿ",
 	"wikibase-otherprojects-wikimania": "ವಿಕಿಮೇನಿಯಾ",
+	"wikibase-sitelinks-sitename-mediawikiwiki": "ಮೀಡಿಯಾವಿಕಿ",
 	"wikimedia-developers": "ಡೆವೆಲಪರ್‌ಗಳು",
 	"interlanguage-link-sitename-wikipedia": "ವಿಕಿಪೀಡಿಯಾ, ಇದು ಸ್ವತಂತ್ರ ವಿಶ್ವಕೋಶ",
 	"wikimedia-statslink": "ಅಂಕಿ ಅಂಶಗಳು",
 	"wikimedia-cookiestatement": "ಕುಕಿ ಹೇಳಿಕೆ",
 	"ext-quicksurveys-name": "ತ್ವರಿತ ಸಮೀಕ್ಷೆಗಳು",
+	"ext-quicksurveys-internal-gdi-safety-survey-answer-positive": "ಹೌದು",
+	"ext-quicksurveys-internal-gdi-safety-survey-answer-negative": "ಇಲ್ಲ",
 	"wikimedia-foundation-projects-of-label-nolink": "ವಿಕಿಮೀಡಿಯಾ ಫೌಂಡೇಶನ್‌ನ ಯೋಜನೆಗಳು",
 	"wikimedia-projects-label": "ವಿಕಿಮೀಡಿಯಾ ಯೋಜನೆಗಳು",
 	"wikimedia-help-translate-prompt": "ಭಾಷಾಂತರಿಸಲು ಸಹಾಯ ಮಾಡುವಿರಾ? [$1 ಪುಟ ಬಿಟ್ಟುಹೋದ ಸಂದೇಶಗಳನ್ನು ಭಾಷಾಂತರಿಸಿ].",
