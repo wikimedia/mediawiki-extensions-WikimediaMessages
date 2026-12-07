@@ -16,6 +16,7 @@
 			"Multichill",
 			"Rillke",
 			"SaldırganSincap",
+			"Sebastian Wallroth",
 			"TMg",
 			"The Evil IP address",
 			"Tischbeinahe",
@@ -54,6 +55,7 @@
 	"wm-license-book-year-of-publication": "Erscheinungsjahr",
 	"wm-license-cecill-text": "Dieses Werk ist [[{{int:wm-license-free-software-wiki-link}}|freie Software]]; es darf unter den Bedingungen der [[{{int:wm-license-cecill-wiki-link}}|CeCILL-Lizenz]] weitergeben oder modifiziert werden.\nDie Bedingungen der CeCILL-Lizenz sind verfügbar unter [{{int:wm-license-cecill-full-link}} www.cecill.info].",
 	"wm-license-cecill-wiki-link": "w:de:CeCILL",
+	"wm-license-cecill-full-link": "http://www.cecill.info/licences/Licence_CeCILL_V2-en.html",
 	"wm-license-creator-alternative-names": "Alternative Namen",
 	"wm-license-creator-description": "Beschreibung",
 	"wm-license-creator-date-of-birth": "Geburtsdatum",
@@ -65,7 +67,7 @@
 	"wm-license-creator-linkback": "Auf die Infoboxvorlage des Erstellers verlinken",
 	"wm-license-fal-text": "Copyleft: Dieses Kunstwerk ist frei, es darf weitergegeben und/oder modifiziert werden entsprechend den Bedingungen der '''[[{{int:wm-license-fal-wiki-link}}|Lizenz „Freie Kunst“]].'''\nDer vollständige Text der Lizenz steht auf der [{{int:wm-license-fal-full-link}} „Copyleft Attitude“-Seite] sowie [{{int:wm-license-fal-full-link-commons}} auf anderen Webseiten].",
 	"wm-license-fal-wiki-link": "w:de:Lizenz Freie Kunst",
-	"wm-license-fal-full-link": "http://artlibre.org/lal/de",
+	"wm-license-fal-full-link": "https://artlibre.org/licence/lal/de/",
 	"wm-license-fal-full-link-commons": "https://commons.wikimedia.org/wiki/Commons:Free_Art_License_1.3",
 	"wm-license-fsf-wiki-link": "w:de:Free Software Foundation",
 	"wm-license-free-software-wiki-link": "w:de:Freie Software",
@@ -105,6 +107,7 @@
 	"wm-license-pd-author-self-any-purpose": "Ich gewähre jedem das bedingungslose Recht, dieses Werk für '''jedweden Zweck''' zu nutzen, es sei denn, Bedingungen sind gesetzlich erforderlich.",
 	"wm-license-pd-author-with-author-any-purpose": "$1 gewährt jedem das bedingungslose Recht, dieses Werk für '''jedweden Zweck''' zu nutzen, es sei denn, Bedingungen sind gesetzlich erforderlich.",
 	"wm-license-pd-usgov-wiki-link": "w:de:Bundesregierung (Vereinigte Staaten)",
+	"wm-license-pd-usgov-work-wiki-link": "w:en:Copyright status of work by the U. S. government",
 	"wm-license-pd-usgov-fema-text": "Diese Datei ist ein Werk eines Mitglieds der ''[[{{int:wm-license-pd-usgov-fema-wiki-link}}|Federal Emergency Management Agency]],'' aufgenommen oder erstellt während der Ausführung seiner Dienstpflichten. Als [[{{int:wm-license-pd-usgov-work-wiki-link}}|Werk]] der [[{{int:wm-license-pd-usgov-wiki-link}}|US-ame­ri­ka­nischen Bundesregierung]] ist diese Datei '''[[{{int:wm-license-pd-wiki-link}}|gemeinfrei]].'''",
 	"wm-license-pd-usgov-military-text": "Diese Datei ist ein Werk eines Mitglieds des [[{{int:wm-license-pd-usgov-military-armed-forces-wiki-link}}|US-Militärs]] oder [[{{int:wm-license-pd-usgov-military-dod-wiki-link}}|Verteidigungsministeriums der Vereinigten Staaten]], aufgenommen oder erstellt während der Ausführung seiner Dienstpflichten. Als [[{{int:wm-license-pd-usgov-work-wiki-link}}|Werk]] der [[{{int:wm-license-pd-usgov-wiki-link}}|US-Bundesregierung]] ist diese Datei '''[[{{int:wm-license-pd-wiki-link}}|gemeinfrei]]'''.",
 	"wm-license-pd-usgov-military-air-force-text": "Diese Datei ist ein Werk eines Mitglieds der ''[[{{int:wm-license-pd-usgov-military-air-force-wiki-link}}|United States Air Force]],'' aufgenommen oder erstellt während der Ausführung seiner Dienstpflichten. Als [[{{int:wm-license-pd-usgov-work-wiki-link}}|Werk]] der [[{{int:wm-license-pd-usgov-wiki-link}}|US-ame­ri­ka­nischen Bundesregierung]] ist diese Datei '''[[{{int:wm-license-pd-wiki-link}}|gemeinfrei]].'''",
@@ -121,5 +124,6 @@
 	"wm-license-self-one-license-with-author": "$1, der Nutzungsrechtsinhaber dieses Werkes, veröffentlicht es hiermit unter der folgenden Lizenz:",
 	"wm-license-self-multiple-licenses": "Ich, der Urheberrechtsinhaber dieses Werkes, veröffentliche es hiermit unter der folgenden Lizenz:",
 	"wm-license-self-multiple-licenses-with-author": "$1, der Urheberrechtsinhaber dieses Werkes, veröffentlicht es hiermit unter der folgenden Lizenz:",
-	"wm-license-self-multiple-licenses-select": "{{#FORMAL:Du darfst|Sie dürfen}} es unter einer der obigen Lizenzen {{#FORMAL:deiner|Ihrer}} Wahl verwenden."
+	"wm-license-self-multiple-licenses-select": "{{#FORMAL:Du darfst|Sie dürfen}} es unter einer der obigen Lizenzen {{#FORMAL:deiner|Ihrer}} Wahl verwenden.",
+	"wm-license-self-invalid-parameter": "Ungültiger Parameter. Diese Public-Domain-Vorlage sollte nicht in der „self“-Vorlage verwendet werden."
 }

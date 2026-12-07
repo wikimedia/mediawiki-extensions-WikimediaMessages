@@ -29,6 +29,7 @@
 		]
 	},
 	"wikimedia-acct_creation_throttle_hit": "Посетители этой вики, использующие ваш IP-адрес, за последнее время ($2) создали $1 {{PLURAL:$1|учётную запись|учётные записи|учётных записей}}, что является допустимым максимумом для такого промежутка времени.\nВ результате, посетители с этого IP-адреса в данный момент больше не могут создавать учётные записи.\n\nЕсли вы находитесь на мероприятии, фокусирующемся на вкладе в проекты Викимедиа, то в решении этой проблемы вам поможет [[m:Mass account creation#Requesting_temporary_lift_of_IP_cap|запрос на временное увеличение лимита для IP]].",
+	"wikimedia-acct_creation_throttle_hit-temp": "Редактирование без учётной записи из вашего региона временно ограничено. [{{fullurl:Special:CreateAccount|campaign=temp-rate-limit}} Создайте учётную запись], чтобы продолжить, или попробуйте позже.",
 	"wikimedia-prefs-user-downloaddata-help-message": "Вы можете зайти на свою страницу настроек в [[m:Special:CentralAuth/$1|других проектах Викимедиа, в которых у вас есть вклад]], чтобы загрузить данные своей учётной записи из этих проектов.",
 	"wikimedia-createacct-imgcaptcha-help": "Не видите изображение? [[{{MediaWiki:createacct-captcha-help-url}}|Запросите учётную запись]]",
 	"wikimedia-centralauth-groupname": "Фонда Викимедиа",
@@ -91,6 +92,7 @@
 	"wikimedia-skin-minerva-donate-banner-message": "Пожертвовать сейчас",
 	"wikimedia-skin-minerva-donate-banner-subtitle": "Если Википедия вам полезна, пожалуйста, сделайте пожертвование.",
 	"wikimedia-skin-minerva-donate-banner-subtitle-generic": "Если этот сайт был вам полезен, пожалуйста, сделайте пожертвование.",
+	"wikimedia-userlogout-temp-moreinfo": "Обратите внимание: использование нескольких временных учётных записей для вандализма, обхода блокировок или сокрытия своей деятельности нарушает правила и может привести к блокировке или другим ограничениям.",
 	"wikimedia-userrights-restricted-group-arbcom": "У пользователя не включена двухфакторная аутентификация, что требуется для арбитров",
 	"wikimedia-userrights-restricted-group-arbcom-private-conditions": "Арбитры должны включить двухфакторную аутентификацию. Это будет проверено при отправке данной формы",
 	"wikimedia-userrights-restricted-group-bureaucrat-private-conditions": "Бюрократы должны включить двухфакторную аутентификацию. Это будет проверено при отправке данной формы",
