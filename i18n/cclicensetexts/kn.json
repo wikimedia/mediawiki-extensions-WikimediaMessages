@@ -3,7 +3,8 @@
 		"authors": [
 			"Anzx",
 			"Omshivaprakash",
-			"~aanzx"
+			"~aanzx",
+			"Srf123"
 		]
 	},
 	"wm-license-cc-attribution": "ವೈಶಿಷ್ಟ್ಯ",
@@ -17,5 +18,5 @@
 	"wm-license-cc-conditions-attribution-header": "ವೈಶಿಷ್ಟ್ಯ",
 	"wm-license-cc-conditions-attribution-text": "ನೀವು ಸೂಕ್ತವಾದ ಕ್ರೆಡಿಟ್ ನೀಡಬೇಕು, ಪರವಾನಗಿಗೆ ಲಿಂಕ್ ಅನ್ನು ಒದಗಿಸಬೇಕು ಮತ್ತು ಯಾವುದೇ ಬದಲಾವಣೆಗಳನ್ನು ಮಾಡಿದ್ದರೆ ಸೂಚಿಸಬೇಕು. ನೀವು ಯಾವುದೇ ಸಮಂಜಸವಾದ ರೀತಿಯಲ್ಲಿ ಮಾಡಬಹುದು, ಆದರೆ ಪರವಾನಗಿದಾರರು ನಿಮ್ಮನ್ನು ಅಥವಾ ನಿಮ್ಮ ಯಾವುದೇ ಬಳಕೆಯನ್ನು ಅನುಮೋದಿಸಿದಂತೆ ರೀತಿಯಲ್ಲಿ ಉಪಯೋಗಿಸಬಾರದು.",
 	"wm-license-cc-conditions-share_alike-header": "ಇರುವುದರಂತೆಯೇ ಹಂಚು",
-	"wm-license-cc-conditions-share_alike-text": "ನೀವು ರೀಮಿಕ್ಸ್ ಮಾಡಿದರೆ, ರೂಪಾಂತರಗೊಳಿಸಿದರೆ ಅಥವಾ ವಸ್ತುವಿನ ಮೇಲೆ ನಿರ್ಮಿಸಿದರೆ, ನಿಮ್ಮ ಕೊಡುಗೆಗಳನ್ನು ನೀವು ಮೂಲದಂತೆ [https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses ಅದೇ ಅಥವಾ ಹೊಂದಾಣಿಕೆಯ ಪರವಾನಗಿ] ಅಡಿಯಲ್ಲಿ ವಿತರಿಸಬೇಕು."
+	"wm-license-cc-conditions-share_alike-text": "ನೀವು ರೀಮಿಕ್ಸ್ ಮಾಡಿದರೆ, ರೂಪಾಂತರಗೊಳಿಸಿದರೆ ಅಥವಾ ವಸ್ತುವಿನ ಮೇಲೆ ನಿರ್ಮಿಸಿದರೆ, ನಿಮ್ಮ ಕೊಡುಗೆಗಳನ್ನು ನೀವು ಮೂಲದಂತೆ [[ccorg:share-your-work/licensing-considerations/compatible-licenses|ಅದೇ ಅಥವಾ ಹೊಂದಾಣಿಕೆಯ ಪರವಾನಗಿಯ]] ಅಡಿಯಲ್ಲಿ ವಿತರಿಸಬೇಕು."
 }

@@ -1,8 +1,49 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nikki"
+			"Nikki",
+			"Vajotwo"
 		]
 	},
-	"wm-commonstrings-seealso": "Védarse anca"
+	"wm-commonstrings-aboutme": "Su mi",
+	"wm-commonstrings-activities": "Atività",
+	"wm-commonstrings-agenda": "Òrdene del jorno",
+	"wm-commonstrings-background": "Contesto",
+	"wm-commonstrings-bylaws": "Statuto",
+	"wm-commonstrings-closed": "Sarà",
+	"wm-commonstrings-conclusion": "Concluzion",
+	"wm-commonstrings-connect": "Coneti",
+	"wm-commonstrings-contacthuman": "Contata na persona",
+	"wm-commonstrings-contactus": "Contàtane",
+	"wm-commonstrings-enterquestion": "Inserisi ła to domanda.",
+	"wm-commonstrings-events": "Eventi",
+	"wm-commonstrings-externallinks": "Łigamenti esterni",
+	"wm-commonstrings-feedback": "Parer",
+	"wm-commonstrings-follow": "Segui",
+	"wm-commonstrings-leadership": "Guida",
+	"wm-commonstrings-mainarticle-prompt": "{{PLURAL:$2|Voze prinsipałe: $1|Voze prinsipałi: $1}}",
+	"wm-commonstrings-mainpage-prompt": "{{PLURAL:$2|Pàjina prinsipałe: $1|Pàjine prinsipałi: $1}}",
+	"wm-commonstrings-mywork": "El me laoro",
+	"wm-commonstrings-news-events": "Notisie e eventi",
+	"wm-commonstrings-noticeboard": "Bacheca",
+	"wm-commonstrings-objectives": "Ojetivi",
+	"wm-commonstrings-ongoing": "In corso",
+	"wm-commonstrings-open": "Verto",
+	"wm-commonstrings-overview": "Panoràmega",
+	"wm-commonstrings-participate": "Partìsipa",
+	"wm-commonstrings-please-remember": "Ricòrdate de: $1",
+	"wm-commonstrings-policies-guidelines": "Regołe e łinee guida",
+	"wm-commonstrings-projects-collaborations": "Projeti e cołaborasion",
+	"wm-commonstrings-purpose": "Scopo",
+	"wm-commonstrings-questions": "Domande?",
+	"wm-commonstrings-register-account": "Rejestra un conto",
+	"wm-commonstrings-reports": "Raporti",
+	"wm-commonstrings-resolutions": "{{PLURAL:$1|Rizołusion}}",
+	"wm-commonstrings-scope": "Ànbito",
+	"wm-commonstrings-seealso": "Védarse anca",
+	"wm-commonstrings-shortcut": "{{PLURAL:$1|Scursatoła|Scursatołe}}",
+	"wm-commonstrings-staff": "Personałe",
+	"wm-commonstrings-talktous": "Pàrlane",
+	"wm-commonstrings-templates": "{{PLURAL:$1|Modeło|Modełi}}",
+	"wm-commonstrings-updates": "Ajornamenti"
 }

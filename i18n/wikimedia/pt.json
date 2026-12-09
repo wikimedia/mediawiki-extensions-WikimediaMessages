@@ -46,7 +46,8 @@
 			"Vinickw",
 			"Vitorvicentevalente",
 			"Waldir",
-			"Yanguas"
+			"Yanguas",
+			"BraunOBruno"
 		]
 	},
 	"wikimediamessages-desc": "Mensagens específicas da Wikimedia",
@@ -424,6 +425,7 @@
 	"readinglists-import-app-with-link": "[$1 Transferir] e instalar a versão mais recente da aplicação Wikipédia:",
 	"readinglists-list-empty-message": "Pode importar esta lista instalando a aplicação da Wikipédia.",
 	"ipinfo-global-contributions-url-label": "Contribuições globais",
+	"checkuser-suggestedinvestigations-queue-view-sockpuppets": "Provável fantocharia",
 	"wikimedia-foundation-projects-label": "Projetos da Fundação Wikimedia",
 	"wikimedia-foundation-projects-of-label-link": "Projetos da [[$1|Fundação Wikimedia]]",
 	"wikimedia-foundation-projects-of-label-nolink": "Projetos da Fundação Wikimedia",
