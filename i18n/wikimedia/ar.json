@@ -404,7 +404,7 @@
 	"right-banner-protect": "حماية الرسائل القابلة للترجمة التي تتم معالجتها بواسطة ملحق الترجمة وتضمينها في لافتات الإشعار المركزي",
 	"protect-level-banner-protect": "اسمح لإداريي الترجمة وإداريي الإشعارات المركزية",
 	"restriction-level-banner-protect": "محمية على مستوى إداريي الترجمة وإداريي الإشعارات المركزية",
-	"wikimedia-centralauth-contribs-locked": "هذا الحساب مقفل عالميا.\nانظر [[m:Special:CentralAuth/$1|تفاصيل الحساب العالمي]] لمزيد من المعلومات.",
+	"wikimedia-centralauth-contribs-locked": "هذا الحساب مغلق عالميًا.\nانظر [[m:Special:CentralAuth/$1|تفاصيل الحساب العالمي]] لمزيد من المعلومات.",
 	"action-viewdeletedfile": "رؤية الملفات والصفحات المحذوفة في النطاقين {{ns:file}} و{{ns:file_talk}}",
 	"right-viewdeletedfile": "رؤية الملفات والصفحات المحذوفة في النطاقين {{ns:file}} و {{ns:file_talk}}",
 	"securepoll-dblist-securepollglobal": "انتخاب مجلس الإدارة",
