@@ -1,6 +1,29 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Vajotwo"
+		]
 	},
-	"wikimedia-graph-tracking-category": "Pàjine co gràfeghi"
+	"wikimedia-logentry-usermerge-mergeuser": "$1 el ga {{GENDER:$2|unìo}} el conto utensa «$4» ($5) in {{GENDER:$8|$6}} ($7)",
+	"wikimedia-logentry-usermerge-deleteuser": "$1 el ga {{GENDER:$2|cançełà}} el conto utensa «$4» ($5)",
+	"wikimedia-log-action-filter-usermerge": "Tipo de asion:",
+	"wikimedia-log-action-filter-usermerge-mergeuser": "Union de conti utensa",
+	"wikimedia-log-action-filter-usermerge-deleteuser": "Cançełasion de conto utensa",
+	"wikimedia-usermerge-logpage": "Rejistro de union de utensa",
+	"wikimedia-usermerge-logpagetext": "Sto cuà el xe un rejistro de łe asion de union de utensa.",
+	"wikimedia-lqt-log-name": "Rejistro de łe discusion struturà",
+	"wikimedia-lqt-log-header": "Sto rejistro el mostra i detaji de łe asion fate inte łe discusion struturà.",
+	"wikimedia-lqt-log-action-move": "spostà [[$1]] da [[$2]] a [[$3]] ($4)",
+	"wikimedia-lqt-log-action-split": "separà [[$1]] da soto [[$3]], col novo argomento «$2»",
+	"wikimedia-lqt-log-action-merge-across": "spostà [[$1]] da soto [[$2]] a soto [[$3]]",
+	"wikimedia-lqt-log-action-merge-down": "unìo [[$1]] soto [[$3]]",
+	"wikimedia-lqt-log-action-subjectedit": "canbià l’argomento de [[$1]] da «$2» a «$3»",
+	"wikimedia-lqt-log-action-resort": "canbià l’òrdene de [[$1]]. Ciave de ordenamento canbià da $2 a $3",
+	"wikimedia-lqt-log-action-signatureedit": "canbià ła firma de [[$1]] da «$2» a «$3»",
+	"wikimedia-graph-tracking-category": "Pàjine co gràfeghi",
+	"wikimedia-graph-tracking-category-desc": "Ła pàjina ła include un tag <code>&lt;graph&gt;</code>.",
+	"wikimedia-graph-broken-category": "Pàjine co gràfeghi mìa funsionanti",
+	"wikimedia-graph-broken-category-desc": "Ła pàjina ła include un tag <code>&lt;graph&gt;</code> doparà in modo mìa vàłido.",
+	"wikimedia-graph-disabled-category": "Pàjine co gràfeghi dezativà",
+	"wikimedia-graph-disabled-category-desc": "Ła pàjina ła include un tag <code>&lt;graph&gt;</code>, che al momento no’l xe disponìbiłe ([[phab:T334940|T334940]])."
 }

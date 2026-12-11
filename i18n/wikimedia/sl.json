@@ -523,5 +523,7 @@
 	"wikimedia-articletopics-topic-mathematics": "Matematika",
 	"wikimedia-articletopics-topic-medicine-and-health": "Medicina in zdravje",
 	"wikimedia-articletopics-topic-physics": "Fizika",
-	"wikimedia-articletopics-topic-technology": "Tehnika"
+	"wikimedia-articletopics-topic-technology": "Tehnika",
+	"wikimedia-2fa-notification-header": "Zdaj konfiguirajte dvofaktorsko avtentikacijo",
+	"wikimedia-2fa-notification-action": "Nastavitev dvofaktorske avtentikacije"
 }

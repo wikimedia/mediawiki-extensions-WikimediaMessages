@@ -6,7 +6,7 @@
 		]
 	},
 	"wm-license-cc-attribution": "جواز",
-	"wm-license-cc-by-sa-3.0-text": "ای ورّک پایل گۆ [[{{int:wm-license-cc-wiki-link}}|کریتیو کامانز]] ئی [[creativecommons:by-sa/3.0/|Attribution-Share Alike 3.0 اجازه ئا سازگار نه بوت]] و شینک بوت.",
+	"wm-license-cc-by-sa-3.0-text": "ای فائیل چێر [[{{int:wm-license-cc-wiki-link}}|کریئیٹیو کامنز]] [[creativecommons:by-sa/3.0/deed.en|بُننام داتین و هَمداب شِنک کُرتین ۳.۰ (Attribution-Share Alike 3.0 Unported)]] لایسنس ءَ شِنک بوتَه.",
 	"wm-license-cc-free": "په شما اجازه اینت:",
 	"wm-license-cc-free-to-share-header": "په شریک کورتین ئا",
 	"wm-license-cc-free-to-share-text": "په کاری کاپی، توزی و انتقال ئا",
@@ -16,5 +16,5 @@
 	"wm-license-cc-conditions-attribution-header": "تخصیص",
 	"wm-license-cc-conditions-attribution-text": "شما باید یک اسری ئا به رقمی که شه مولف یا جواز دهوکی نیمه گاه نشانی بوته نسبت دهیت (نه بئ رقمی که شما نشان ب دهیت که شما ای اسرا پُشتیوانی ئه کنیت).",
 	"wm-license-cc-conditions-share_alike-header": "یکرنگین شریک کورتین",
-	"wm-license-cc-conditions-share_alike-text": "اگه ای اسری تا تغیر،تبدیل یا که بُنیاد ئی جۆڑ بکنیت، توانیت که بدست آته ئین اسرا تانا گۆ یک رقمین مجوز ئا شیک بکنیت."
+	"wm-license-cc-conditions-share_alike-text": "اگه شما ای مَوادّ ءَ پَدا هۆر کن اِت، بَدل کن اِت یا ایشانی بُنیاد ءَ چیزّے اَڈ کن اِت، بائِد اِنت وتی بَهر و کار ءَ چێر [[ccorg:share-your-work/licensing-considerations/compatible-licenses|هَما یا هَمگامێن لایسنس]] ءَ که اَسل ءَ هست، شِنگ کن اِت."
 }
