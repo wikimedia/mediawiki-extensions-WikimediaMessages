@@ -1,5 +1,14 @@
 {
 	"@metadata": {
-		"authors": []
-	}
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"wikimedia-logentry-usermerge-mergeuser": "$1 el ga {{GENDER:$2|unìo}} el conto utensa «$4» ($5) in {{GENDER:$8|$6}} ($7)",
+	"wikimedia-logentry-usermerge-deleteuser": "$1 el ga {{GENDER:$2|cançełà}} el conto utensa «$4» ($5)",
+	"wikimedia-log-action-filter-usermerge": "Tipo de asion:",
+	"wikimedia-log-action-filter-usermerge-mergeuser": "Union de conti utensa",
+	"wikimedia-log-action-filter-usermerge-deleteuser": "Cançełasion de conto utensa",
+	"wikimedia-usermerge-logpage": "Rejistro de union de utensa",
+	"wikimedia-usermerge-logpagetext": "Sto cuà el xe un rejistro de łe asion de union de utensa."
 }

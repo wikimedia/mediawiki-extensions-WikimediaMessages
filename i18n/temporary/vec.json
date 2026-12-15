@@ -2,10 +2,16 @@
 	"@metadata": {
 		"authors": [
 			"Candalua",
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
 	"grouppage-oversight": "{{ns:project}}:Supervision",
 	"group-oversight": "Supervixori",
-	"group-oversight-member": "{{GENDER:$1|supervixore|supervixora}}"
+	"group-oversight-member": "{{GENDER:$1|utensa co l’aceso a Oversight}}",
+	"hello": "Ciao",
+	"please-translate": "Juta a tradur inte ła to łéngua",
+	"please-translate-short": "Juta a tradur",
+	"thank-you": "{{GENDER:$1|Grassie.}}",
+	"specialinvestigate-feedback": "Łasa el to parer"
 }
