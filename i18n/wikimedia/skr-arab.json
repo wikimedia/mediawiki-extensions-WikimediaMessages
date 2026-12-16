@@ -17,6 +17,7 @@
 	"wikibase-sitelinks-wikivoyage": "وکی سیرسپاٹا",
 	"wikibase-sitelinks-wiktionary": "وکشنری",
 	"wikimedia-developers": "ترقی ݙیوݨ آلے",
+	"wikimedia-boardelection-echo-category-title": "تُساں حالی تائیں Wikimedia Foundation بورڈ آف ٹرسٹیز چوناں وچ ووٹ کائنی ݙتا",
 	"wikimedia-statslink": "شماریات",
 	"wikimedia-wikistats-label": "وکی شماریات",
 	"wikimedia-cookiestatement": "کوکی تفصیلاں",
@@ -29,6 +30,7 @@
 	"wikimedia-foundation-department-longname-talentculture": "عوامی شعبہ",
 	"wikimedia-articletopics-group-geography": "علاقے",
 	"wikimedia-articletopics-group-culture": "کلچر",
+	"wikimedia-articletopics-group-history-and-society": "تاریخ تے سماج",
 	"wikimedia-articletopics-topic-africa": "افریقہ",
 	"wikimedia-articletopics-topic-asia": "ایشیاء",
 	"wikimedia-articletopics-topic-europe": "یورپ",
@@ -49,5 +51,7 @@
 	"wikimedia-articletopics-topic-mathematics": "ریاضی",
 	"wikimedia-articletopics-topic-physics": "فزکس",
 	"wikimedia-articletopics-topic-technology": "ٹیکنالوجی",
+	"wikimedia-2fa-echo-category-title": "تہاݙے کھاتے تے ݙو عنصری تصدیق فعال کائنی",
+	"wikimedia-2fa-notification-body": "ایہ $1 توں پہلے کرو، نتاں تساں اپݨے کجھ ورتکار گروہ کھو ݙیسو۔",
 	"wikimedia-2fa-notification-info": "ٻیاں معلومات"
 }

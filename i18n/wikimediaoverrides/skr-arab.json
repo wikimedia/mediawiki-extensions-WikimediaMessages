@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikimedia-rest-module-site.v1-desc": "وکی میڈیا منصوبے دیاں سائٹاں بارے معلومات ݙیندے، سائٹ میپس سمیت۔ غلط سکرپنگ روکݨ تے بنیادی ڈھانچے دا منصفانہ ورتارا یقینی بݨاوݨ واسطے، ایں API وچ اینڈ پوائنٹس تئیں رسائی مخصوص ورتکار گروہاں تئیں محدود ہے۔ ایں بارے ہور معلومات واسطے جو ایں API تئیں کون رسائی حاصل کر سڳدے، ݙیکھو [CDN/Backend_api/Sitemap_access](https://wikitech.wikimedia.org/wiki/CDN/Backend_api/Sitemap_access) یا [mailto:bot-traffic@wikimedia.org bot-traffic@wikimedia.org] نال رابطہ کرو۔",
+	"wikimedia-oathauth-notifications-recoverycodes-generated-for-user-contact": "اعتماد تے سلامتی نال رابطہ کرو"
+}

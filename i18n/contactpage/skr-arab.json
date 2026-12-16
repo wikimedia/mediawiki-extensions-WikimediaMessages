@@ -1,10 +1,20 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"contactpage-license-request-group": "وکی میڈیا چیپٹر، موضوعاتی تنظیم، یا ورتکار گروہ تے عنوان (جے کوئی ہووے)",
+	"contactpage-title-affcomusergroup": "ورتکار گروہ شروع کرݨ واسطے درخواست ݙیوو",
+	"contactpage-affcom-user-group-name-label": "'''ناں'''\n* تجویز کردہ ناں: وکی میڈیا برادری ورتکار گروہ [تہاݙا علاقہ یا موضوع]\n* جے تساں کوئی ٻیا ناں چݨݨ چاہندے او تاں [[Special:MyLanguage/Wikimedia user groups/Name guidelines|ناں رہنما اصول]] ݙیکھو۔",
+	"contactpage-affcom-user-group-wikipage-label": "'''وکی ورقہ'''\n* مہربانی کر کے میٹا وکی تے اپݨے گروہ دے ورقے دا ڳانڈھا ݙیوو۔ جے تہاݙا حالے ورقہ کائنی تاں تساں ایں [[Special:MyLanguage/Wikimedia user groups/Wikipage setup guide|ترتیب رہنما]] دا جائزہ گھن سڳدے او۔ تہاݙے میٹا وکی ورقے وچ ہووݨا چاہیدا ہے:\n** تہاݙے گروہ بارے بنیادی معلومات؛ تے\n** پہلے سال واسطے تہاݙے گروہ دیاں منصوبہ بند سرگرمیاں دا خاکہ۔",
+	"contactpage-affcom-user-group-logo-label": "'''لوگو'''* مہربانی کر کے اپݨے ورتکار گروہ دے لوگو دی کامنز فائل ݙو ڳانڈھا ݙیوو۔",
+	"contactpage-affcom-user-group-rules-label": "'''ورتکار گروہ اصول'''\n* تساں ورتکار گروہ بݨاوݨ دے اہل او جے:\n** تہاݙے کول گھٹ توں گھٹ '''3 رکن''' ہون جنہاں دیاں '''300 یا ودھ شراکتاں''' کہیں وکی میڈیا منصوبے وچ ہک رجسٹرڈ کھاتے توں ہوون جیہڑا '''6 مہینیاں''' توں ودھ عرصے توں موجود ہووے؛\n** تساں [[Special:MyLanguage/Wikimedia user groups/Agreement and code of conduct|'''ورتکار گروہ معاہدہ تے ضابطہ اخلاق''']] دی پابندی تے رضامند او؛\n** تساں [[foundation:Special:MyLanguage/Policy:Trademark_policy|'''ٹریڈ مارک پالیسی''']] تے عمل کرݨ تے رضامند او؛ تے\n** تساں ٻیاں وکی میڈیا تنظیماں توں آزاد او۔",
+	"contactpage-affcom-user-group-terms-label": "میں اُتے ݙتے ڳئے اصول پڑھ گھدے ہن تے انہاں نال تے [[Special:MyLanguage/Wikimedia user groups/Agreement and code of conduct|ورتکار گروہ معاہدہ تے ضابطہ اخلاق]] نال رضامند ہاں۔",
+	"contactpage-affcom-user-group-intent-letter-label": "'''ارادے دا خط'''\n* گروہ دے طور تے، تہاکوں ٻیاں وکی میڈیا تنظیماں توں آزاد ہووݨا چاہیدا ہے۔ مہربانی کر کے سارے متاثر/اوورلیپ کرݨ آلے وکی میڈیا منصوبیاں تے تحریک ملحقاں واسطے اپݨے گروہ دے عوامی ارادے دے خط دا ڳانڈھا ݙیوو۔ جے تہاݙے کول حالے ایہ کائنی تاں تساں ایہ [[Special:MyLanguage/Wikimedia Foundation Affiliates Strategy/Implementation/User Group recognition process/Letter of intent example|تجویز کردہ عبارت]] ورت سڳدے او۔",
 	"contactpage-movecom-signup-username-label": "تہاݙا(ے) ورتݨ ناں",
+	"contactpage-movecom-signup-affiliation-affiliates": "وکی میڈیا تحریک ملحقہ (چیپٹر، موضوعاتی تنظیماں، ورتکار گروہ)",
 	"contactpage-movecom-signup-display-name": "ناں",
 	"contactpage-movecom-signup-display-username": "ورتݨ ناں",
 	"contactpage-movecom-signup-display-nameusername": "ناں تے ورتݨ ناں"

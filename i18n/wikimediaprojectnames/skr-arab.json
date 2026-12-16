@@ -1,16 +1,20 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"project-localized-name-aewikimedia": "متحدہ عرب امارات دے وکی میڈینز ورتکار گروہ",
 	"project-localized-name-anpwiki": "انگیکا وکیپیڈیا",
 	"project-localized-name-aswikiquote": "آسامی وکی ٻول",
+	"project-localized-name-azwikimedia": "آذربائیجانی وکی میڈینز ورتکار گروہ",
 	"project-localized-name-bjnwikiquote": "بنجار وکی ٻول",
 	"project-localized-name-bnwikivoyage": "بنگالی وکی سیرسپاٹا",
 	"project-localized-name-cswikivoyage": "چیک وکی سیرسپاٹا",
 	"project-localized-name-dgawiki": "ڈگار وکی پیڈیا",
 	"project-localized-name-dinwiki": "ڈنکا وکی پیڈیا",
+	"project-localized-name-gewikimedia": "وکی میڈیا برادری ورتکار گروہ جارجیا",
 	"project-localized-name-group-wikibooks": "وکی کتاباں",
 	"project-localized-name-group-wikinews": "وکی خبراں",
 	"project-localized-name-group-wikipedia": "وکیپیڈیا",
@@ -19,22 +23,30 @@
 	"project-localized-name-group-wikiversity": "وکی ورسٹی",
 	"project-localized-name-group-wikivoyage": "وکی سیرسپاٹا",
 	"project-localized-name-group-wiktionary": "وکشنری",
+	"project-localized-name-grwikimedia": "وکی میڈیا برادری ورتکار گروہ یونان",
 	"project-localized-name-guwwikinews": "گن وکی خبراں",
 	"project-localized-name-guwwikiquote": "گن وکی ٻول",
+	"project-localized-name-hiwikimedia": "ہندی وکی میڈینز ورتکار گروہ",
 	"project-localized-name-hiwikisource": "ہندی وکی ماخذ",
 	"project-localized-name-idwikimedia": "وکیمیڈیا انڈونیشیاء",
 	"project-localized-name-jawikivoyage": "جاپانی وکی سیرسپاٹا",
 	"project-localized-name-kgewiki": "کومیرنگ وکیپیڈیا",
 	"project-localized-name-liwikinews": "لِمبرڳِش وکی خبراں",
+	"project-localized-name-maiwikimedia": "میتھلی وکی میڈینز ورتکار گروہ",
 	"project-localized-name-mniwiki": "منی پوری وکی پیڈیا",
 	"project-localized-name-mniwiktionary": "منی پوری وکشنری",
 	"project-localized-name-niawiki": "نیاس وکی پیڈیا",
 	"project-localized-name-niawiktionary": "نیاس وکشنری",
 	"project-localized-name-pswikivoyage": "پشتو وکی سیرسپاٹا",
+	"project-localized-name-romdwikimedia": "رومانیہ تے مالدووا دے وکی میڈینز ورتکار گروہ",
 	"project-localized-name-sahwikiquote": "ساکھا وکی ٻول",
 	"project-localized-name-satwiki": "سینتالی وکی پیڈیا",
 	"project-localized-name-shnwiki": "شان وکیپیڈیا",
 	"project-localized-name-shnwikibooks": "شان وکی کتاباں",
 	"project-localized-name-shnwikinews": "شان وکیپیڈیا",
-	"project-localized-name-thankyouwiki": "شکریہ!"
+	"project-localized-name-thankyouwiki": "شکریہ!",
+	"project-localized-name-thwikimedia": "تھائی وکی میڈینز ورتکار گروہ",
+	"project-localized-name-uzwikimedia": "ازبک زبان دے وکی میڈینز ورتکار گروہ",
+	"project-localized-name-wamugwikimedia": "وکیپیڈیا ایشیائی مہینہ ورتکار گروہ",
+	"project-localized-name-wbwikimedia": "مغربی بنگال وکی میڈینز ورتکار گروہ"
 }
