@@ -8,7 +8,7 @@
 	"sitesupport": "کومک کورتین",
 	"tooltip-n-sitesupport": "وترا پُشتیوانی بکنیت",
 	"wikimedia-copyright-footer": "متن تحت [https://creativecommons.org/licenses/by-sa/4.0/ Creative Commons Attribution-ShareAlike License] بِه دسترس ئا اینت؛\nدیگرین شرایط امکان دارنت که اعمال به‌ێنت.\n[https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use  ئی استفاده‌ئی شرایط‌ئا] په گیشتیرین مالوماتی خاتیرا بگیندیت.",
-	"wikimedia-copyrightwarning": "گۆ تغیرانی ذخیره کورتین ئا، [https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use ایستیپاده ئی شرط] ئانه قبول ئه کنیت، و مجبوران قبول ئه کنیت که وتي شراکت ئانه بي [https://creativecommons.org/licenses/by-sa/4.0/ CC BY-SA 4.0 License] و [https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_GNU_Free_Documentation_License GFDL] ئی تا شینک ئه کنیت.\nشما قبول ئه کنیت ای یک لینک یا نشانگ ئی است که مربوت بئ کریتیو کامنز ئا اینت.",
+	"wikimedia-copyrightwarning": "گۆن رَد و بَدلانی ثبت کُرتین ءَ، شما گۆن [https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use کارمرزی شَرتان] تِپاک اِت، و پَہ هَمێشَگ وتی بَهر و کار ءَ چێر [https://creativecommons.org/licenses/by-sa/4.0/ CC BY-SA 4.0 لایسنس] و [https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_GNU_Free_Documentation_License GFDL] ءَ یَل دَئِت.\nشما تِپاک اِت که یک هایپرلِنک یا URL پَہ کریئیٹیو کامنز لایسنس ءِ بُنیاد ءَ نام گِپتین ءُ بُننام دیگ ءَ بَسّ اِنت.",
 	"wikibase-sitelinks-wikinews": "ویکی نۆچئ",
 	"wikibase-sitelinks-wikiquote": "ویکی گیچین گپ",
 	"wikibase-sitelinks-wikisource": "ویکی‌سرچمه‌گ",
@@ -16,5 +16,7 @@
 	"wikibase-otherprojects-wikipedia": "ویکی‌پيڈیا",
 	"wikibase-otherprojects-wikisource": "ویکی‌سرچمه‌گ",
 	"wikimedia-developers": "پراخ کنۆک ئان",
-	"interlanguage-link-wikipedia": "ویکی‌پيڈیا"
+	"interlanguage-link-wikipedia": "ویکی‌پيڈیا",
+	"wikimedia-statslink": "شمار و حساب",
+	"wikimedia-cookiestatement": "کوکی ءِ جارنامه"
 }
