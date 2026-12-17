@@ -209,6 +209,7 @@
 	"group-sysadmin-member": "{{GENDER:$1|administrator|administratorka}} systemu",
 	"group-translator": "Tłumacze",
 	"group-translator-member": "{{GENDER:$1|tłumacz|tłumaczka}}",
+	"grouppage-translator": "{{ns:project}}:Tłumacze",
 	"group-translationadmin": "Administratorzy tłumaczeń",
 	"group-translationadmin-member": "{{GENDER:$1|administrator|administratorka}} tłumaczeń",
 	"grouppage-translationadmin": "{{ns:project}}:Administratorzy tłumaczeń",
