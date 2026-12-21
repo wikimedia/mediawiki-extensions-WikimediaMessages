@@ -92,6 +92,7 @@
 	"wikimedia-emailauth-accountrecovery-intro": "Odzyskaj swoje konto Wikimedia",
 	"wikimedia-emailauth-accountrecovery-registeredemail-label": "Adres e-mail zarejestrowany na Twoim koncie Wikimedia",
 	"wikimedia-oathauth-delete-warning-final-privileged-user": "Masz uprawnienia na {{GRAMMAR:MS.lp|{{SITENAME}}}}, które wymagają uwierzytelniania dwuskładnikowego.\n\n<strong>Możesz [https://meta.wikimedia.org/wiki/Mandatory_two-factor_authentication_for_users_with_some_extended_rights utracić te uprawnienia] i konieczne może być ponowne, ręczne ich przyznanie.</strong> \n\nWskazówka: Dodaj nową metodę zanim usuniesz tę.",
+	"wikimedia-oathauth-recovery-codes-expired-error": "<strong>Twoje tymczasowe startowe kody odzyskiwania straciły ważność</strong>\n\nTymczasowe startowe kody odzyskiwania, które zostały wysłane do Ciebie w wiadomości e-mail, straciły ważność. Aby odzyskać dostęp do konta, skontaktuj się z [mailto:ca@wikimedia.org ca@wikimedia.org].",
 	"wikimedia-userlogout-temp-moreinfo": "Należy pamiętać, że korzystanie z wielu kont tymczasowych w celu szkodzenia, uniknięcia blokady lub wykrycia narusza zasady tej wiki i może skutkować blokadami lub innymi ograniczeniami.",
 	"wikimedia-userrights-restricted-group-arbcom": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest wymagane od członków Komitetu Arbitrażowego",
 	"wikimedia-userrights-restricted-group-bureaucrat": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest wymagane od biurokratów",
