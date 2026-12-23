@@ -98,5 +98,7 @@
 	"wikimedia-userrights-restricted-group-bureaucrat": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest wymagane od biurokratów",
 	"wikimedia-userrights-restricted-group-checkuser": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest [[m:Special:MyLanguage/CheckUser policy|wymagane]] dla checkuserów",
 	"wikimedia-userrights-restricted-group-interface-admin": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest [[m:Special:MyLanguage/Interface administrators|wymagane]] dla administratorów interfejsu",
-	"wikimedia-userrights-restricted-group-suppress": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest [[m:Special:MyLanguage/Oversight policy|wymagane]] dla rewizorów"
+	"wikimedia-userrights-restricted-group-suppress": "Użytkownik nie ma włączonego uwierzytelniania dwuskładnikowego, które jest [[m:Special:MyLanguage/Oversight policy|wymagane]] dla rewizorów",
+	"wikimedia-userrights-restricted-group-bureaucrat-private-conditions": "Biurokraci [[m:Special:MyLanguage/Bureaucrats|muszą mieć włączone uwierzytelnianie dwuskładnikowe]], co zostanie sprawdzone podczas przesyłania formularza.",
+	"wikimedia-userrights-restricted-group-u4c-member-private-conditions": "Członkowie U4C [[m:Special:MyLanguage/Universal Code of Conduct/Coordinating Committee#Global group|muszą mieć włączone uwierzytelnianie dwuskładnikowe]], co zostanie sprawdzone podczas przesyłania formularza."
 }

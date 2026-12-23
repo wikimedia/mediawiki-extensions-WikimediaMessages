@@ -66,7 +66,7 @@
 	"wikimedia-userrights-restricted-group-wikidata-staff": "De Benotzer huet d'Zwee-Faktor-Authentifizéierung net aktivéiert, déi fir Membere vum Wikidata-Personal obligatoresch ass",
 	"wikimedia-userrights-restricted-group-wikifunctions-staff": "De Benotzer huet d'Zwee-Faktor-Authentifizéierung net aktivéiert, déi fir Membere vum Wikifunctions-Personal obligatoresch ass",
 	"wikimedia-userrights-restricted-group-wmf-researcher": "De Benotzer huet d'Zwee-Faktor-Authentifizéierung net aktivéiert, déi fir global Administrateuren WMF-Fuerscher obligatoresch ass",
-	"wikimedia-userrights-restricted-group-bureaucrat-private-conditions": "Bürokrate mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
+	"wikimedia-userrights-restricted-group-bureaucrat-private-conditions": "Bürokrate [[m:Special:MyLanguage/Bureaucrats|mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn]], wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-centralnoticeadmin-private-conditions": "CentralNotice-Administrateure [[m:Special:MyLanguage/Meta:Central notice administrators|mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn]], wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-editor-private-conditions": "Editeure mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-founder-private-conditions": "Grënner mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
@@ -76,7 +76,7 @@
 	"wikimedia-userrights-restricted-group-staff-private-conditions": "Personal muss d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-steward-private-conditions": "Stewarde [[m:Special:MyLanguage/Stewards|mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn]], wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-translationadmin-private-conditions": "Iwwersetzungsadministrateure mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
-	"wikimedia-userrights-restricted-group-u4c-member-private-conditions": "U4C-Membere mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
+	"wikimedia-userrights-restricted-group-u4c-member-private-conditions": "U4C-Membere [[m:Special:MyLanguage/Universal Code of Conduct/Coordinating Committee#Global group|mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn]], wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-wikidata-staff-private-conditions": "Membere vum Wikidata-Personal mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt",
 	"wikimedia-userrights-restricted-group-wikifunctions-staff-private-conditions": "Membere vum Wikifunctions-Personal mussen d'Zwee-Faktor-Authentifizéierung aktivéiert hunn, wat beim Ofschécke vum Formulaire iwwerpréift gëtt"
 }
