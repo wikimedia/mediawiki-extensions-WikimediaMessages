@@ -3,7 +3,8 @@
 		"authors": [
 			"Beta16",
 			"Super nabla",
-			"Varnent"
+			"Varnent",
+			"GpieroMW"
 		]
 	},
 	"wm-commonstrings-aboutme": "Su di me",
@@ -44,6 +45,6 @@
 	"wm-commonstrings-shortcut": "{{PLURAL:$1|Scorciatoia|Scorciatoie}}",
 	"wm-commonstrings-staff": "Staff",
 	"wm-commonstrings-talktous": "Contattaci",
-	"wm-commonstrings-templates": "Template",
+	"wm-commonstrings-templates": "{{PLURAL:$1|Template|Template}}",
 	"wm-commonstrings-updates": "Aggiornamenti"
 }

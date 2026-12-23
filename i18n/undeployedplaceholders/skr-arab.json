@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikimedia-logentry-usermerge-mergeuser": "$1 نے ورتن آلا کھاتہ \"$4\" ($5) {{GENDER:$8|$6}} ($7) وچ {{GENDER:$2|ملایا}}",
+	"wikimedia-logentry-usermerge-deleteuser": "$1 نے ورتن آلا کھاتہ \"$4\" ($5) {{GENDER:$2|حذف کیتا}}",
+	"wikimedia-log-action-filter-usermerge": "کارروائی دی قسم:",
+	"wikimedia-log-action-filter-usermerge-mergeuser": "ورتن آلا کھاتہ ملاپ",
+	"wikimedia-log-action-filter-usermerge-deleteuser": "ورتن آلا کھاتہ حذف",
+	"wikimedia-usermerge-logpage": "ورتن آلا ملاپ لاگ",
+	"wikimedia-usermerge-logpagetext": "ایہ ورتن آلا ملاپ کارروائیاں دا لاگ ہے۔",
+	"wikimedia-lqt-log-name": "تھریڈ بحث لاگ",
+	"wikimedia-lqt-log-header": "ایہ لاگ بحث تھریڈاں تے کیتیاں ڳئیاں کارروائیاں دی تفصیل ݙیندے۔",
+	"wikimedia-lqt-log-action-move": "[[$1]] کوں [[$2]] توں [[$3]] تے منتقل کیتا ($4)",
+	"wikimedia-lqt-log-action-split": "[[$1]] کوں [[$3]] دے تھلوں ونڈیا، نویں موضوع \"$2\" نال",
+	"wikimedia-lqt-log-action-merge-across": "[[$1]] کوں [[$2]] دے تھلوں [[$3]] دے تھلے منتقل کیتا",
+	"wikimedia-lqt-log-action-merge-down": "[[$1]] کوں [[$3]] دے تھلے ملایا",
+	"wikimedia-lqt-log-action-subjectedit": "[[$1]] دا موضوع \"$2\" توں \"$3\" وچ تبدیل کیتا",
+	"wikimedia-lqt-log-action-resort": "[[$1]] دی ترتیب بدلی۔ ترتیب کنجی $2 توں $3 بدلی",
+	"wikimedia-lqt-log-action-signatureedit": "[[$1]] دا دستخط \"$2\" توں \"$3\" وچ تبدیل کیتا",
+	"wikimedia-graph-tracking-category": "گراف والے صفحات",
+	"wikimedia-graph-tracking-category-desc": "ورقے وچ <code>&lt;graph&gt;</code> ٹیگ شامل ہے۔",
+	"wikimedia-graph-broken-category": "ٹٹے ہوئے گراف والے صفحات",
+	"wikimedia-graph-broken-category-desc": "ورقے وچ غلط ورتݨ آلا <code>&lt;graph&gt;</code> ٹیگ شامل ہے۔",
+	"wikimedia-graph-disabled-category": "غیر فعال گراف والے صفحات",
+	"wikimedia-graph-disabled-category-desc": "صفحے وچ ہک <code>&lt;graph&gt;</code> ٹیگ شامل ہے، جیہڑا عارضی طور تے دستیاب کائنی ([[phab:T334940|T334940]])۔"
+}
