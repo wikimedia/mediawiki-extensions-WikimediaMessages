@@ -4,6 +4,17 @@
 			"Tauqeerkhansurani"
 		]
 	},
+	"wikimedia-logentry-usermerge-mergeuser": "$1 نے ورتن آلا کھاتہ \"$4\" ($5) {{GENDER:$8|$6}} ($7) وچ {{GENDER:$2|ملایا}}",
+	"wikimedia-logentry-usermerge-deleteuser": "$1 نے ورتن آلا کھاتہ \"$4\" ($5) {{GENDER:$2|حذف کیتا}}",
+	"wikimedia-log-action-filter-usermerge": "کارروائی دی قسم:",
+	"wikimedia-log-action-filter-usermerge-mergeuser": "ورتن آلا کھاتہ ملاپ",
+	"wikimedia-log-action-filter-usermerge-deleteuser": "ورتن آلا کھاتہ حذف",
+	"wikimedia-usermerge-logpage": "ورتن آلا ملاپ لاگ",
+	"wikimedia-usermerge-logpagetext": "ایہ ورتن آلا ملاپ کارروائیاں دا لاگ ہے۔",
+	"wikimedia-graph-tracking-category": "گراف والے صفحات",
 	"wikimedia-graph-tracking-category-desc": "ورقے وچ <code>&lt;graph&gt;</code> ٹیگ شامل ہے۔",
-	"wikimedia-graph-broken-category-desc": "ورقے وچ غلط ورتݨ آلا <code>&lt;graph&gt;</code> ٹیگ شامل ہے۔"
+	"wikimedia-graph-broken-category": "ٹٹے ہوئے گراف والے صفحات",
+	"wikimedia-graph-broken-category-desc": "ورقے وچ غلط ورتݨ آلا <code>&lt;graph&gt;</code> ٹیگ شامل ہے۔",
+	"wikimedia-graph-disabled-category": "غیر فعال گراف والے صفحات",
+	"wikimedia-graph-disabled-category-desc": "صفحے وچ ہک <code>&lt;graph&gt;</code> ٹیگ شامل ہے، جیہڑا عارضی طور تے دستیاب کائنی ([[phab:T334940|T334940]])۔"
 }

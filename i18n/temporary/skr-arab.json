@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"grouppage-oversight": "{{ns:project}}:Oversight",
+	"group-oversight": "نگران",
+	"group-oversight-member": "{{GENDER:$1|نگران}}",
+	"hello": "مہربانی کر تے اپݨی زبان وچ ترجمہ کرݨ وچ مدد کرو",
+	"please-translate": "ترجمہ کرݨ وچ مدد کرو",
+	"please-translate-short": "ترجمے دی مدد",
+	"thank-you": "{{GENDER:$1|شکریہ۔}}",
+	"specialinvestigate-feedback": "رائے چھوڑو"
+}
