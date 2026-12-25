@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"wm-codeofconduct": "ضابطہ اخلاق"
+	"wm-codeofconduct": "ضابطہ اخلاق",
+	"wm-techcodeofconduct": "ضابطہ اخلاق"
 }

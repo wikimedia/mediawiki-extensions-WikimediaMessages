@@ -1,11 +1,49 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"wm-commonstrings-aboutme": "میݙے بارے",
 	"wm-commonstrings-activities": "سرگرمیاں",
+	"wm-commonstrings-agenda": "ایجنڈا",
+	"wm-commonstrings-background": "پس منظر",
+	"wm-commonstrings-bylaws": "ضمنی قوانین",
+	"wm-commonstrings-closed": "بند تھیا",
+	"wm-commonstrings-conclusion": "نتیجہ",
+	"wm-commonstrings-connect": "جوڑو",
+	"wm-commonstrings-contacthuman": "انسان نال رابطہ کرو",
+	"wm-commonstrings-contactus": "ساکوں ملو",
+	"wm-commonstrings-enterquestion": "اپݨا سوال درج کرو۔",
+	"wm-commonstrings-events": "ایونٹ",
 	"wm-commonstrings-externallinks": "ٻاہرلے لنک",
 	"wm-commonstrings-feedback": "فیڈ بیک",
-	"wm-commonstrings-leadership": "لیڈرشپ"
+	"wm-commonstrings-follow": "فالو",
+	"wm-commonstrings-leadership": "لیڈرشپ",
+	"wm-commonstrings-mainarticle-prompt": "{{PLURAL:$2|اہم مضمون: $1|اہم مضامین: $1}}",
+	"wm-commonstrings-mainpage-prompt": "{{PLURAL:$2|اہم صفحہ: $1|اہم صفحات: $1}}",
+	"wm-commonstrings-mywork": "میݙا کم",
+	"wm-commonstrings-news-events": "خبراں تے ایونٹ",
+	"wm-commonstrings-noticeboard": "نوٹس بورڈ",
+	"wm-commonstrings-objectives": "مقاصد",
+	"wm-commonstrings-ongoing": "جاری",
+	"wm-commonstrings-open": "کھلا",
+	"wm-commonstrings-overview": "اُتلی نظر",
+	"wm-commonstrings-participate": "شرکت کرو",
+	"wm-commonstrings-please-remember": "مہربانی کر کے یاد رکھو: $1",
+	"wm-commonstrings-policies-guidelines": "پالیسیاں تے رہنمائی",
+	"wm-commonstrings-projects-collaborations": "منصوبے تے تعاون",
+	"wm-commonstrings-purpose": "مقصد",
+	"wm-commonstrings-questions": "سوال؟",
+	"wm-commonstrings-register-account": "کھاتہ رجسٹر کرو",
+	"wm-commonstrings-reports": "رپورٹاں",
+	"wm-commonstrings-resolutions": "{{PLURAL:$1|قرارداد|قرارداداں}}",
+	"wm-commonstrings-scope": "کھنڈار، وسعت",
+	"wm-commonstrings-seealso": "ایہ وی ݙیکھو",
+	"wm-commonstrings-shortcut": "{{PLURAL:$1|شارٹ کٹ|شارٹ کٹس}}",
+	"wm-commonstrings-staff": "عملہ",
+	"wm-commonstrings-talktous": "اساں نال ڳالھ کرو",
+	"wm-commonstrings-templates": "{{PLURAL:$1|سانچہ|سانچے}}",
+	"wm-commonstrings-updates": "اپ ڈیٹ"
 }
