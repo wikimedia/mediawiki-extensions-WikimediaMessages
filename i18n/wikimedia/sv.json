@@ -123,6 +123,7 @@
 	"group-ipblock-exempt": "Undantagna från IP-blockering",
 	"group-ipblock-exempt-member": "{{GENDER:$1|undantagen från IP-blockering}}",
 	"grouppage-ipblock-exempt": "{{ns:project}}:Undantagna från IP-blockering",
+	"group-local-bot": "Lokala botar",
 	"group-noratelimit": "Konton utan hastighetsgränser",
 	"group-noratelimit-member": "{{GENDER:$1|konton utan hastighetsgränser}}",
 	"grouppage-noratelimit": "{{ns:project}}:Konton utan hastighetsgränser",
