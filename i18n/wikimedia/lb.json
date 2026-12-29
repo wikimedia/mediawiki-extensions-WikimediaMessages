@@ -147,6 +147,7 @@
 	"wikifunctions-editing-copyrightwarning-function": "Andeems Dir op „Verëffentlechen“ klickt, erkläert Dir Iech mat de [//foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use Benotzungsbedingungen] averstanen an domat, datt Är Kontributioun ënner der [//creativecommons.org/publicdomain/zero/1.0/ Creative-Commons-CC0-Lizenz] verëffentlecht gëtt an dat net widderruff ka ginn.",
 	"wikifunctions-editing-copyrightwarning-implementation": "Andeems Dir op „Verëffentlechen“ klickt, erkläert Dir Iech mat de [//foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use Benotzungsbedingungen] averstanen an domat, datt Är Kontributioun ënner der [https://www.apache.org/licenses/LICENSE-2.0 Apache-2.0-Lizenz] verëffentlecht gëtt an dat net widderruff ka ginn.",
 	"wikimedia-mobile-mainpage-title-loggedin": "{{GENDER:$1|Wëllkomm}} $1!",
+	"wikibase-repo-name": "Wikidata",
 	"wikibase-page-schema-author-name": "Contributeure vu Wikimedia-Projeten",
 	"wikibase-statementsection-constraints": "Limitatiounen",
 	"wikibase-sitelinks-wikibooks": "Wikibooks",
