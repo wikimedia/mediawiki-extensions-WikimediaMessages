@@ -80,5 +80,6 @@
 	"wikimedia-userrights-restricted-group-arbcom-private-conditions": "Členové arbitrážního výboru musejí mít povolenou dvoufaktorovou autorizaci, což se kontroluje při odeslání formuláře",
 	"wikimedia-userrights-restricted-group-bureaucrat-private-conditions": "Byrokraté musejí mít povolenou dvoufaktorovou autorizaci, což se kontroluje při odeslání formuláře",
 	"wikimedia-userrights-restricted-group-checkuser-private-conditions": "Revizoři [[m:Special:MyLanguage/CheckUser policy|musejí mít povolenou dvoufaktorovou autorizaci]], což se kontroluje při odeslání formuláře",
+	"wikimedia-userrights-restricted-group-founder-private-conditions": "Zakladatelé musejí mít povolenou dvoufaktorovou autorizaci, což se kontroluje při odeslání formuláře",
 	"wikimedia-userrights-restricted-group-interface-admin-private-conditions": "Správci rozhraní [[m:Special:MyLanguage/Interface administrators|musejí mít povolenou dvoufaktorovou autorizaci]], což se kontroluje při odeslání formuláře"
 }
