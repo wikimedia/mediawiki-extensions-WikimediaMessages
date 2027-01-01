@@ -5,7 +5,8 @@
 			"GinawaSaHapon",
 			"Multichill",
 			"MuratTheTurkish",
-			"Sky Harbor"
+			"Sky Harbor",
+			"Jojit fb"
 		]
 	},
 	"wm-license-attribution-with-author-text": "Nagpapahintulot sa sinuman ang may-hawak ng karapatang-ari sa talaksang ito, $1, na gamitin ito '''para sa anumang layunin, basta't''' angkop na binabanggit ang tagahawak ng karapatang-ari.  Pinapayagan ang muling pagpapamahagi, gawaing hango, pangkomersiyong paggamit, at lahat ng iba pang paggamit.",
@@ -48,7 +49,7 @@
 	"wm-license-creator-location-of-birth-and-death": "Lugar ng kapanganakan/kamatayan",
 	"wm-license-creator-work-period": "Panahon ng paghahanap-buhay",
 	"wm-license-creator-work-location": "Lugar ng hanap-buhay",
-	"wm-license-creator-linkback": "Kawing pabalik sa suleras ng kahon ng kabatiran ng Tagapaglikha",
+	"wm-license-creator-linkback": "Link pabalik sa padron ng kahon ng kabatiran ng Tagapaglikha",
 	"wm-license-fal-text": "Kopyang Pakaliwa: Malaya ang akdang pansining na ito; maaari mo itong muling ipamahagi at/o baguhin ito ayon sa mga patakaran ng '''[[{{int:wm-license-fal-wiki-link}}|Lisensyang Malayang Sining]]'''.  Matatagpuan mo ang isang halimbawa ng lisensyang ito mula sa [{{int:wm-license-fal-full-link}} sityong Ugaling Kopyang Pakaliwa] pati na sa iba pang mga sityo.",
 	"wm-license-fal-wiki-link": "w:tl:Lisensiya ng Malayang Sining",
 	"wm-license-fal-full-link": "http://artlibre.org/lal/en",

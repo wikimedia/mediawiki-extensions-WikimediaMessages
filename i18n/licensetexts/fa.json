@@ -56,7 +56,7 @@
 	"wm-license-creator-date-of-birth-and-death": "تاریخ تولد/درگذشت",
 	"wm-license-creator-location-of-birth": "زادگاه",
 	"wm-license-creator-location-of-birth-and-death": "محل تولد/مرگ",
-	"wm-license-creator-work-period": "دوره کار",
+	"wm-license-creator-work-period": "دورهٔ کاری",
 	"wm-license-creator-work-location": "محل کار",
 	"wm-license-creator-linkback": "پیوند بازگشت به خالق الگوی جعبه اطلاعاتی",
 	"wm-license-fal-text": "کپی‌لفت: این اثر هنری آزاد است؛ شما می‌توانید آن را بازتوزیع کرده و/یا طبق شرایط '''[[{{int:wm-license-fal-wiki-link}}|مجوز آزاد هنری]]''' تغییر دهید. شما می‌توانید نمونه‌ای از این مجوز را در [{{int:wm-license-fal-full-link}} سایت وضعیت کپی‌لفت] و نیز در [{{int:wm-license-fal-full-link-commons}} دیگر سایت‌ها] پیدا کنید.",
@@ -108,10 +108,10 @@
 	"wm-license-pd-usgov-noaa-text": "این پرونده حاصل کار یکی از کارکنان [[{{int:wm-license-pd-usgov-noaa-wiki-link}}|سازمان ملی اقیانوسی و جوی ایالات متحده]] است، و در طول فعالیت‌های رسمی یک فرد گرفته یا ایجاد شده است. به عنوان [[{{int:wm-license-pd-usgov-work-wiki-link}}|محصولی]] از [[{{int:wm-license-pd-usgov-wiki-link}}|دولت فدرال ایالات متحده]]، این پرونده در '''[[{{int:wm-license-pd-wiki-link}}|مالکیت عمومی]]''' است.",
 	"wm-license-pd-wiki-link": "w:fa:مالکیت عمومی",
 	"wm-license-self": "من، صاحب حقوق قانونی این اثر، به این وسیله این اثر را تحت  {{PLURAL:$1|اجازه‌نامه|اجازه‌نامه‌های}} ذیل منتشر می‌کنم:",
-	"wm-license-self-with-author": "$1، صاحب حقوق قانونی این اثر، به این وسیله این اثر را تحت {{PLURAL:$2|اجازه‌نامه|اجازه‌نامه‌های}} ذیل منتشر می‌کنم:",
-	"wm-license-self-one-license": "من، صاحب حقوق قانونی این اثر، به این وسیله این اثر را تحث اجازه‌نامهٔ ذیل منتشر می‌کنم:",
+	"wm-license-self-with-author": "$1، دارندهٔ حق نشر این اثر، بدین‌وسیله آن را تحت {{PLURAL:$2|مجوز|مجوزهای}} زیر منتشر می‌کند:",
+	"wm-license-self-one-license": "من، صاحب حق نشر این اثر، بدین‌وسیله آن را تحت اجازه‌نامهٔ زیر منتشر می‌کنم:",
 	"wm-license-self-one-license-with-author": "$1، صاحب حقوق قانونی این اثر، به این وسیله آن را تحت اجازه‌نامهٔ زیر منتشر می‌کند:",
-	"wm-license-self-multiple-licenses": "من، صاحب حقوق قانونی این اثر، به این وسیله این اثر را تحث اجازه‌نامه‌های ذیل منتشر می‌کنم:",
-	"wm-license-self-multiple-licenses-with-author": "$1، صاحب حقوق قانونی این اثر، به این وسیله این اثر را تحث اجازه‌نامه‌های ذیل منتشر می‌کند:",
+	"wm-license-self-multiple-licenses": "من، صاحب حق نشر این اثر، بدین‌وسیله آن را تحت مجوزهای زیر منتشر می‌کنم:",
+	"wm-license-self-multiple-licenses-with-author": "$1، صاحب حق نشر این اثر، بدین‌وسیله آن را تحت اجازه‌نامه‌های زیر منتشر می‌کند:",
 	"wm-license-self-multiple-licenses-select": "می‌توانید مجوز دلخواه خود را برگزینید."
 }
